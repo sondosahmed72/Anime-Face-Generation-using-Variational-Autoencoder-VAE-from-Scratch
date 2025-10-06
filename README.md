@@ -1,4 +1,4 @@
-# 🎨 Anime Face Generation using Variational Autoencoder (VAE) from Scratch
+#  Anime Face Generation using Variational Autoencoder (VAE) from Scratch
 
 This project implements a **Variational Autoencoder (VAE)** from scratch using **TensorFlow** to generate **anime-style faces**.  
 The model is trained on the **[Anime Face Dataset](https://www.kaggle.com/datasets/splcher/animefacedataset)** using a fully custom training loop with `tf.GradientTape`.
